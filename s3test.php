@@ -4,9 +4,9 @@ ini_set('display_startup_errors', '1');
 error_reporting(E_ALL);
 
 // 1. Konfigurasi Filebase
-$accessKey = 'C209A801E44CBA06B8A1';
-$secretKey = 'kpaRuEjNlkhrhjXVAQ0OFzxUcKBN5MjJxG8nbP2S';
-$bucket    = 'coba-filebase';
+$accessKey = '';
+$secretKey = '';
+$bucket    = 'coba-filebase'; //sesuai dengan nama bucket
 $region    = 'auto';
 $endpoint  = 'https://s3.filebase.io';
 $host      = parse_url($endpoint, PHP_URL_HOST);
